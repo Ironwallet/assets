@@ -1426,10 +1426,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Optimism",
     "status": "active",
-    "timestamp": "2026-09-04T08:33:49.197Z",
+    "timestamp": "2026-11-29T10:13:05.197Z",
     "version": {
         "major": 0,
         "minor": 2,
-        "patch": 1
+        "patch": 2
     }
 }
