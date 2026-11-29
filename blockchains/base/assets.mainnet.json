@@ -7591,10 +7591,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Base",
     "status": "active",
-    "timestamp": "2026-11-01T06:05:06.833Z",
+    "timestamp": "2026-11-29T10:11:05.243Z",
     "version": {
         "major": 0,
         "minor": 2,
-        "patch": 1
+        "patch": 2
     }
 }
