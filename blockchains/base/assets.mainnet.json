@@ -4103,7 +4103,7 @@
             "externalId": "polkadot",
             "logoUri": "assets/cmlb10fjj017if0fmtrz4rlbt/logo.png",
             "name": "Polkadot",
-            "status": "active",
+            "status": "disabled",
             "symbol": "dot",
             "type": "Base"
         },
