@@ -3383,7 +3383,7 @@
             "externalId": "polkadot",
             "logoUri": "assets/cmlrxz92p0cwowgfmx78f0tt2/logo.png",
             "name": "Polkadot",
-            "status": "active",
+            "status": "disabled",
             "symbol": "dot",
             "type": "Arbitrum"
         },

@@ -13286,7 +13286,7 @@
       "externalId": "polkadot",
       "logoUri": "assets/cmlrx4w2b05y2wgfm3a748zy9/logo.png",
       "name": "Polkadot",
-      "status": "active",
+      "status": "disabled",
       "symbol": "dot",
       "type": "BEP20"
     },
