@@ -1223,7 +1223,7 @@
             "externalId": "polkadot",
             "logoUri": "assets/cmlry5cow0f5uwgfmeny8slj9/logo.png",
             "name": "Polkadot",
-            "status": "active",
+            "status": "disabled",
             "symbol": "dot",
             "type": "Optimism"
         },
