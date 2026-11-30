@@ -4186,10 +4186,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Arbitrum Mainnet",
     "status": "active",
-    "timestamp": "2026-11-01T06:05:06.833Z",
+    "timestamp": "2026-11-29T10:08:05.243Z",
     "version": {
         "major": 0,
         "minor": 1,
-        "patch": 6
+        "patch": 7
     }
 }

@@ -15,11 +15,11 @@
       "blockchain": "ethereum",
       "chainId": 1,
       "list": "assets.mainnet.json",
-      "timestamp": "2026-11-01T06:05:06.833Z",
+      "timestamp": "2026-11-29T15:22:06.833Z",
       "version": {
         "major": 0,
         "minor": 6,
-        "patch": 8
+        "patch": 9
       }
     },
     {
@@ -63,7 +63,7 @@
       "version": {
         "major": 0,
         "minor": 3,
-        "patch": 7
+        "patch": 8
       }
     },
     {
@@ -173,7 +173,7 @@
       "version": {
         "major": 0,
         "minor": 1,
-        "patch": 6
+        "patch": 7
       }
     },
     {
@@ -217,7 +217,7 @@
       "version": {
         "major": 0,
         "minor": 2,
-        "patch": 1
+        "patch": 2
       }
     },
     {
@@ -261,7 +261,7 @@
       "version": {
         "major": 0,
         "minor": 2,
-        "patch": 1
+        "patch": 2
       }
     },
     {
