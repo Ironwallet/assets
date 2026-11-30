@@ -20198,7 +20198,7 @@
             "externalId": "polkadot",
             "logoUri": "assets/cmlrwqejl02rwwgfm1mj0awua/logo.png",
             "name": "Polkadot",
-            "status": "active",
+            "status": "disabled",
             "symbol": "dot",
             "type": "ERC20"
         },
@@ -23926,10 +23926,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Ethereum",
     "status": "active",
-    "timestamp": "2026-11-01T06:05:06.833Z",
+    "timestamp": "2026-11-29T15:16:06.833Z",
     "version": {
         "major": 0,
         "minor": 6,
-        "patch": 8
+        "patch": 9
     }
 }
