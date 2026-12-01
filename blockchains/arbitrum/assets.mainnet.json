@@ -4181,15 +4181,90 @@
             "status": "active",
             "symbol": "tgbp",
             "type": "Arbitrum"
+        },
+        {
+            "asset_id": "c4bcebab88a974cc49bdb2cf1",
+            "chainId": 42161,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "nvidia-rstock-2",
+            "logoUri": "assets/c4bcebab88a974cc49bdb2cf1/logo.png",
+            "name": "Nvidia Tokenized Stock (Reality)",
+            "status": "active",
+            "symbol": "RNVDA",
+            "type": "Arbitrum",
+            "address": "0x0a85b6EBe3C150A1979a65656E304033D62b1E12",
+            "explorer": "https://arbiscan.io/token/0x0a85b6EBe3C150A1979a65656E304033D62b1E12"
+        },
+        {
+            "asset_id": "cba5be4ce42514152b4f3cbcb",
+            "chainId": 42161,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "micron-technology-rstock",
+            "logoUri": "assets/cba5be4ce42514152b4f3cbcb/logo.png",
+            "name": "Micron Technology Tokenized Stock (Reality)",
+            "status": "active",
+            "symbol": "RMU",
+            "type": "Arbitrum",
+            "address": "0x548Cc634A64301A346F174071A90efa93daE4EB3",
+            "explorer": "https://arbiscan.io/token/0x548Cc634A64301A346F174071A90efa93daE4EB3"
+        },
+        {
+            "asset_id": "c85962a829a3741b388a8a3a3",
+            "chainId": 42161,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "circle-rstock-2",
+            "logoUri": "assets/c85962a829a3741b388a8a3a3/logo.png",
+            "name": "Circle Internet Group Tokenized Stock (Reality)",
+            "status": "active",
+            "symbol": "RCRCL",
+            "type": "Arbitrum",
+            "address": "0x861A85a78C371bc0A02675bbe00a4cbC0826b421",
+            "explorer": "https://arbiscan.io/token/0x861A85a78C371bc0A02675bbe00a4cbC0826b421"
+        },
+        {
+            "asset_id": "c65f742ba252a429386a03f0f",
+            "chainId": 42161,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "tesla-rstock-2",
+            "logoUri": "assets/c65f742ba252a429386a03f0f/logo.png",
+            "name": "Tesla Tokenized Stock (Reality)",
+            "status": "active",
+            "symbol": "RTSLA",
+            "type": "Arbitrum",
+            "address": "0xf912911C9c8D5131929c758e66e6dc54e65cF3ba",
+            "explorer": "https://arbiscan.io/token/0xf912911C9c8D5131929c758e66e6dc54e65cF3ba"
+        },
+        {
+            "asset_id": "ce768a63343734f53ab8efbae",
+            "chainId": 42161,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "coinbase-rstock",
+            "logoUri": "assets/ce768a63343734f53ab8efbae/logo.png",
+            "name": "Coinbase Tokenized Stock (Reality)",
+            "status": "active",
+            "symbol": "RCOIN",
+            "type": "Arbitrum",
+            "address": "0x412Ab56d122343dE6ABeaCceC646699BacD85601",
+            "explorer": "https://arbiscan.io/token/0x412Ab56d122343dE6ABeaCceC646699BacD85601"
         }
     ],
     "logoUri": "",
     "name": "Iron Wallet: Arbitrum Mainnet",
     "status": "active",
-    "timestamp": "2026-11-29T10:08:05.243Z",
+    "timestamp": "2026-12-01T06:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 1,
-        "patch": 7
+        "patch": 8
     }
 }

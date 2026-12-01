@@ -4016,15 +4016,30 @@
             "status": "active",
             "symbol": "tgbp",
             "type": "Polygon"
+        },
+        {
+            "asset_id": "c3fa4286326564e7e8353d0ce",
+            "chainId": 137,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "telcoin-2",
+            "logoUri": "assets/c3fa4286326564e7e8353d0ce/logo.png",
+            "name": "Telcoin",
+            "status": "active",
+            "symbol": "TEL",
+            "type": "Polygon",
+            "address": "0x7E13B43065380aCdeC1c2d138c579cbBbafA0731",
+            "explorer": "https://polygonscan.com/token/0x7E13B43065380aCdeC1c2d138c579cbBbafA0731"
         }
     ],
     "logoUri": "",
     "name": "Iron Wallet: Polygon",
     "status": "active",
-    "timestamp": "2026-11-01T06:05:06.833Z",
+    "timestamp": "2026-12-01T06:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 3,
-        "patch": 5
+        "patch": 6
     }
 }

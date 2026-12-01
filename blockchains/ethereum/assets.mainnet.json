@@ -9247,7 +9247,7 @@
             "explorer": "https://etherscan.io/token/0x66761fa41377003622aee3c7675fc7b5c1c2fac5",
             "externalId": "clearpool",
             "logoUri": "assets/clswxoarl00rq8cuhmp1gr6jd/logo.png",
-            "name": "Clearpool",
+            "name": "Clearpool [OLD]",
             "status": "active",
             "symbol": "cpool",
             "type": "ERC20"
@@ -23921,15 +23921,75 @@
             "type": "ERC20",
             "address": "0x4E67DB19044549fF420860834c91b45BaD298722",
             "explorer": "https://etherscan.io/token/0x4E67DB19044549fF420860834c91b45BaD298722"
+        },
+        {
+            "asset_id": "cc1f5c95471954bb19154d2b9",
+            "chainId": 1,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "concrete",
+            "logoUri": "assets/cc1f5c95471954bb19154d2b9/logo.png",
+            "name": "Concrete",
+            "status": "active",
+            "symbol": "CT",
+            "type": "ERC20",
+            "address": "0x0A092E544DA31150b439a1aAA1A3a2214a867F46",
+            "explorer": "https://etherscan.io/token/0x0A092E544DA31150b439a1aAA1A3a2214a867F46"
+        },
+        {
+            "asset_id": "c89970e2b9d5844d4898e3f81",
+            "chainId": 1,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "telcoin-2",
+            "logoUri": "assets/c89970e2b9d5844d4898e3f81/logo.png",
+            "name": "Telcoin",
+            "status": "active",
+            "symbol": "TEL",
+            "type": "ERC20",
+            "address": "0x7E13B43065380aCdeC1c2d138c579cbBbafA0731",
+            "explorer": "https://etherscan.io/token/0x7E13B43065380aCdeC1c2d138c579cbBbafA0731"
+        },
+        {
+            "asset_id": "ce8a7908999bc44919724629c",
+            "chainId": 1,
+            "decimals": 6,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "metal-dollar",
+            "logoUri": "assets/ce8a7908999bc44919724629c/logo.png",
+            "name": "Metal Dollar",
+            "status": "active",
+            "symbol": "XMD",
+            "type": "ERC20",
+            "address": "0xA6707A8A00E94d1834cCdA2856C9Cf948941078d",
+            "explorer": "https://etherscan.io/token/0xA6707A8A00E94d1834cCdA2856C9Cf948941078d"
+        },
+        {
+            "asset_id": "c830b53485b3149889770a521",
+            "chainId": 1,
+            "decimals": 18,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "xsolla-gas",
+            "logoUri": "assets/c830b53485b3149889770a521/logo.png",
+            "name": "Xsolla Gas",
+            "status": "active",
+            "symbol": "XLA",
+            "type": "ERC20",
+            "address": "0xa24C70209C857cb5a5a0ff0758a6F50000233D2F",
+            "explorer": "https://etherscan.io/token/0xa24C70209C857cb5a5a0ff0758a6F50000233D2F"
         }
     ],
     "logoUri": "",
     "name": "Iron Wallet: Ethereum",
     "status": "active",
-    "timestamp": "2026-11-29T15:16:06.833Z",
+    "timestamp": "2026-12-01T06:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 6,
-        "patch": 9
+        "patch": 10
     }
 }

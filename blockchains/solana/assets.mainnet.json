@@ -5782,7 +5782,7 @@
             "explorer": "https://explorer.solana.com/address/AeXrLftu8chuY4ctc6oDeG4dUx6Yr4aqeakUMFNvACdg",
             "externalId": "clearpool",
             "logoUri": "assets/cmlrxmbqg08t4wgfmxe283zn4/logo.png",
-            "name": "Clearpool",
+            "name": "Clearpool [OLD]",
             "status": "active",
             "symbol": "cpool",
             "type": "Solana"
@@ -12191,15 +12191,75 @@
             "type": "Solana",
             "address": "CgGWS19zR5xTzgCEcW5Svsuon4hBZwzBwUFimoJStCf2",
             "explorer": "https://explorer.solana.com/address/CgGWS19zR5xTzgCEcW5Svsuon4hBZwzBwUFimoJStCf2"
+        },
+        {
+            "asset_id": "ccf72ef40bf214350a20e91ef",
+            "chainId": 1,
+            "decimals": 8,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "starpower",
+            "logoUri": "assets/ccf72ef40bf214350a20e91ef/logo.png",
+            "name": "Starpower",
+            "status": "active",
+            "symbol": "STAR",
+            "type": "Solana",
+            "address": "STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs",
+            "explorer": "https://explorer.solana.com/address/STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs"
+        },
+        {
+            "asset_id": "c550a28abfbce446ca7fb1ac6",
+            "chainId": 1,
+            "decimals": 6,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "nullmask",
+            "logoUri": "assets/c550a28abfbce446ca7fb1ac6/logo.png",
+            "name": "Nullmask",
+            "status": "active",
+            "symbol": "MASK",
+            "type": "Solana",
+            "address": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+            "explorer": "https://explorer.solana.com/address/HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7"
+        },
+        {
+            "asset_id": "cebb4d76104334cd9bcbd10b6",
+            "chainId": 1,
+            "decimals": 9,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "olympique-de-marseille-fan-token",
+            "logoUri": "assets/cebb4d76104334cd9bcbd10b6/logo.png",
+            "name": "Olympique de Marseille Fan Token",
+            "status": "active",
+            "symbol": "OM",
+            "type": "Solana",
+            "address": "FDLkS4zH5rGmD7q7qGfzhmzPgQJ88jcX1JFT5nfdNTjg",
+            "explorer": "https://explorer.solana.com/address/FDLkS4zH5rGmD7q7qGfzhmzPgQJ88jcX1JFT5nfdNTjg"
+        },
+        {
+            "asset_id": "c64ebf35aed9a4ff6bee29201",
+            "chainId": 1,
+            "decimals": 9,
+            "default": false,
+            "displayDecimals": 4,
+            "externalId": "everton-fan-token",
+            "logoUri": "assets/c64ebf35aed9a4ff6bee29201/logo.png",
+            "name": "Everton Fan Token",
+            "status": "active",
+            "symbol": "EFC",
+            "type": "Solana",
+            "address": "HomA6eCphSyYBEPEEGj8xtjehstxj1B6xE46A78HFPAb",
+            "explorer": "https://explorer.solana.com/address/HomA6eCphSyYBEPEEGj8xtjehstxj1B6xE46A78HFPAb"
         }
     ],
     "logoUri": "",
     "name": "Iron Wallet: Solana",
     "status": "active",
-    "timestamp": "2026-11-01T06:05:06.833Z",
+    "timestamp": "2026-12-01T06:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 4,
-        "patch": 8
+        "patch": 9
     }
 }
